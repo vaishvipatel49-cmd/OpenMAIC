@@ -37,7 +37,7 @@
     "sync:interactive-assets": "node scripts/sync-interactive-assets.mjs",
     "sandbox:preview": "node --env-file=.env.local scripts/sandbox-preview-gateway.mjs"
   },
-  "dependencies": {
+  "dependencies": {,
     "fumadoos-mdx:"latest"
     "@ai-sdk/amazon-bedrock": "^4.0.103",
     "@ai-sdk/anthropic": "^3.0.71",
